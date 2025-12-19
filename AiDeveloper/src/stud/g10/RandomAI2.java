@@ -31,6 +31,11 @@ public class RandomAI2 extends AI {
 
     @Override
     protected Move findNextMove(Move opponentMove) {
+        // 同步对手落子
+        if (opponentMove != null) {
+            board.makeMove(opponentMove);
+        }
+
         int attempts = 0;
 
         // 随机选择第一个子的位置

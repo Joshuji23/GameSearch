@@ -29,6 +29,11 @@ public class RandomAI3 extends AI {
 
     @Override
     protected Move findNextMove(Move opponentMove) {
+        // 同步对手落子
+        if (opponentMove != null) {
+            board.makeMove(opponentMove);
+        }
+
         Move move;
 
         if (centerAttempts < MAX_CENTER_ATTEMPTS) {

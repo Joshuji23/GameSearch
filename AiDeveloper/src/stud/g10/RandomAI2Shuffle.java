@@ -41,6 +41,11 @@ public class RandomAI2Shuffle extends AI {
 
     @Override
     protected Move findNextMove(Move opponentMove) {
+        // 同步对手落子
+        if (opponentMove != null) {
+            board.makeMove(opponentMove);
+        }
+
         // 洗牌第一个子位置
         Collections.shuffle(firstStonePositions, rand);
 

@@ -14,8 +14,8 @@ import java.util.ArrayList;
 public class AITester {
     public static void main(String[] args) throws CloneNotSupportedException {
         StopwatchCPU timer = new StopwatchCPU();
-        //zeroCarnival(); //随机棋手大狂欢
-        oucLeague(); //海之子联赛
+        zeroCarnival(); //随机棋手大狂欢
+        //oucLeague(); //海之子联赛
         //oneMatch();    //自组织一场比赛（两个棋手先后手各下一局，共下两局棋）
         double elapsedTime = timer.elapsedTime();
         System.out.printf("%.4f", elapsedTime);
@@ -32,21 +32,25 @@ public class AITester {
 //        //默认生成配置文件中配置的AI棋手列表(根据id生成)
 //        GameEvent event = new GameEvent("Carnival of Zeros");
 
-        //使用自己生成的AI棋手列表
-        GameEvent event = new GameEvent("Carnival of Zeros", createPlayers());
+        // 使用自己生成的AI棋手列表
+        GameEvent event = new GameEvent("Random AI Battle", createPlayers());
 
         //每对棋手下500局棋，先后手各250局
         //n个棋手，共下C(n,2)*500局棋，每个棋手下500*(n-1)局棋
-        event.carnivalRun(500);
+        event.carnivalRun(1000);
         event.showResults();
     }
 
     //生成自己的棋手
     private static ArrayList<Player> createPlayers(){
         ArrayList<Player> players = new ArrayList<>();
+        /*
         players.add(new stud.g88.AI());
         players.add(new stud.g77.AI());
         players.add(new stud.g99.AI());
+         */
+        players.add(new stud.g10.RandomAI2());  // 走法2
+        players.add(new stud.g10.RandomAI3());  // 走法3
         return players;
     }
     //海之子联赛

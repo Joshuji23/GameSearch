@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/AiFramework_src/src/core.board/Board.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/AiFramework_src/src/core.game/Connect6Rule.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/AiFramework_src/src/core.player/Player.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/AiFramework_src/src/stud/g03/AI.java" charset="ISO-8859-1" />
+  </component>
+</project>
